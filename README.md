@@ -1,44 +1,25 @@
-# Animal Project - Estudo de Herança em Java
+<p align="center">
+  <img src=".github/logo.svg" width="480" alt="Animais">
+</p>
 
-## Objetivo
+# Animais
 
-Projeto criado para praticar os principais conceitos de Programação Orientada a Objetos (POO) em Java:
+Estudo de orientação a objetos em Java modelando animais: classe abstrata `Animal` e as filhas `Dog` e `Cat`, com sobrescrita, sobrecarga, enums e validações.
 
-- Herança 
-- Sobrescrita de métodos 
-- Sobrecarga de métodos (Overload)
-- Classes abstratas 
-- Enum para valores fixos
+## Stack
 
-A ideia é modelar animais usando uma classe pai (`Animal`) e classes filhas como `Dog` e `Cat`.
+- Java
 
----
+## Arquitetura
 
-## Objetivo
+- `model/`: `Animal`, `Dog` e `Cat`
+- `enums/`: cor do pelo, habitat e nível de treino
+- `util/Validations.java`: validações
+- `app/Main.java`: execução dos exemplos
 
-**O que entendi:** Aprendi herança, `super()`, sobrescrita (`@Override`), sobrecarga, `enum` e encapsulamento, entendendo como reutilizar código e organizar melhor as classes.
+## Comandos
 
-**Decisões tomadas:** Usei herança para evitar repetição, `enum` para limitar valores fixos e sobrescrita/sobrecarga para deixar comportamentos mais específicos.
-
-**Como testei:** Testei tudo na `Main`, criando objetos e chamando métodos para verificar se os comportamentos estavam funcionando corretamente.
-
-## Estrutura do Projeto
-
-```text
-app/
-  Main.java
-
-enums/
-  FurColor.java
-  Habitat.java
-  TrainingLevel.java
-
-model/
-  Animal.java
-  Cat.java
-  Dog.java
-
-util/
-  Validations.java
-
-```
+| Comando | Para que serve |
+| :-- | :-- |
+| `javac -d out app/*.java model/*.java enums/*.java util/*.java` | compila o projeto |
+| `java -cp out app.Main` | roda os exemplos |
